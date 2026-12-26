@@ -1,4 +1,4 @@
-# Container Dashboard Status v1.02. Build with: docker build -t jason4bury/container-dashboard-status:1.02 .
+# Container Dashboard Status v1.03. Build with: docker build -t jason4bury/container-dashboard-status:1.03 .
 # Node.js is pinned to an exact version so every build is the same; bump it here on purpose.
 ARG NODE_IMAGE=node:24.24.0-bookworm-slim
 
@@ -13,7 +13,7 @@ RUN npm ci --omit=dev --omit=optional
 FROM ${NODE_IMAGE}
 LABEL org.opencontainers.image.title="Container Dashboard Status" \
       org.opencontainers.image.description="Read-only web page showing the Docker containers on each of your machines, their memory and when they were last updated" \
-      org.opencontainers.image.version="1.02" \
+      org.opencontainers.image.version="1.03" \
       org.opencontainers.image.source="https://github.com/jason4bury/Container-Dashboard-Status" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.authors="Jason Rhodes"

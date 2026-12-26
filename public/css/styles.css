@@ -7,6 +7,7 @@
   --panel: #1c1f26;
   --panel-2: #23262f;
   --border: #2e323d;
+  --scrollbar: var(--border);  /* slim scrollbar thumb */
   --text: #e7e9ee;
   --muted: #9a9fad;
   --accent: #3fa7d6;
@@ -23,6 +24,7 @@
   :root:not([data-theme="dark"]) {
     color-scheme: light;
     --bg: #f4f6f9; --panel: #ffffff; --panel-2: #eef1f5; --border: #d9dee6;
+    --scrollbar: #808999;  /* slim scrollbar thumb: darker than --border so it shows in the light look */
     --text: #1d222b; --muted: #5f6878; --accent: #1f7fae; --accent-hover: #176990;
     --good: #23885a; --warn: #a86b00; --bad: #c73a3a; --idle: #8a91a0;
     --bar: #1f7fae; --bar-high: #b97800; --shadow: 0 6px 18px rgba(30, 40, 60, 0.12);
@@ -31,13 +33,14 @@
 :root[data-theme="light"] {
   color-scheme: light;
   --bg: #f4f6f9; --panel: #ffffff; --panel-2: #eef1f5; --border: #d9dee6;
+  --scrollbar: #808999;  /* slim scrollbar thumb: darker than --border so it shows in the light look */
   --text: #1d222b; --muted: #5f6878; --accent: #1f7fae; --accent-hover: #176990;
   --good: #23885a; --warn: #a86b00; --bad: #c73a3a; --idle: #8a91a0;
   --bar: #1f7fae; --bar-high: #b97800; --shadow: 0 6px 18px rgba(30, 40, 60, 0.12);
 }
 
 /* Slim scrollbars, in the app's own colours (they follow the light and dark looks). */
-html, * { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+html, * { scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
