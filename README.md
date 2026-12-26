@@ -6,9 +6,9 @@
 
 A read-only web page showing which Docker containers run on each of your machines, how much memory they use and when they were last updated, run in Docker.
 
-![Version](https://img.shields.io/badge/version-v1.00-blue)
+![Version](https://img.shields.io/badge/version-v1.01-blue)
 ![Platform](https://img.shields.io/badge/platform-Docker-2496ED?logo=docker&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Container-Dashboard-Status)
 
@@ -39,7 +39,7 @@ Container Dashboard Status reads the Docker Engine of each machine you add (this
 
 - Docker with Docker Compose v2 (Docker Desktop on Windows, or Docker Engine on Linux or a NAS)
 - For other machines: SSH turned on, with Docker usable by the SSH user (see [Setting up a machine for SSH](#setting-up-a-machine-for-ssh))
-- To run without Docker: Node.js 22.12 or later
+- To run without Docker: Node.js 24 or later
 
 ## 📦 Installation
 
@@ -79,6 +79,7 @@ The machines and the SSH key are added in **Settings** on the page. The port is 
 | `REFRESH_SECONDS` | | How often the page checks again (default 30, at least 10) |
 | `HOSTS` | | The machines to show at first, until any are added in Settings: comma-separated `Name=address` |
 | `SSH_FINGERPRINTS` | | Only trust machines whose SSH host key has one of these fingerprints |
+| `PUID`, `PGID` | | The user and group the app runs as in the container (default 1000, the image's `node` user), such as `1026` and `100` for a Synology user. The app makes its data folder belong to them and gives them the Docker socket's group when it starts; if they can't write to the folder or use the socket, it runs as root and its log says so |
 
 The app refuses to start if the sign-in settings are missing or still the example values, and says which one in `docker compose logs container-dashboard-status`.
 
@@ -113,7 +114,7 @@ The app refuses to start if the sign-in settings are missing or still the exampl
 
 ### Running without Docker
 
-Install Node.js 22.12+, run `npm ci --omit=dev --omit=optional`, set the settings in `.env` and start it with `npm start`. Add this PC as `npipe:////./pipe/docker_engine` for Docker Desktop on Windows. Settings are kept in `./data` unless `DATA_DIR` is set, and it listens on port 3040 unless `PORT` is set.
+Install Node.js 24+, run `npm ci --omit=dev --omit=optional`, set the settings in `.env` and start it with `npm start`. Add this PC as `npipe:////./pipe/docker_engine` for Docker Desktop on Windows. Settings are kept in `./data` unless `DATA_DIR` is set, and it listens on port 3040 unless `PORT` is set.
 
 ### Project layout
 
