@@ -1,7 +1,7 @@
 {
   "name": "container-dashboard-status",
   "displayName": "Container Dashboard Status",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Node.js/web tool for seeing which Docker containers run on each of your machines, their memory and when their images were updated, self-hosted in Docker",
   "copyright": "Copyright (c) 2026 Jason Rhodes",
   "author": "Jason Rhodes",

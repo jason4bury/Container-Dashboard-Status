@@ -6,7 +6,7 @@
 
 A read-only web page showing which Docker containers run on each of your machines, how much memory they use and when they were last updated, run in Docker.
 
-![Version](https://img.shields.io/badge/version-v1.01-blue)
+![Version](https://img.shields.io/badge/version-v1.02-blue)
 ![Platform](https://img.shields.io/badge/platform-Docker-2496ED?logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)

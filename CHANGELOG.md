@@ -6,6 +6,12 @@ v<major>.<minor> (two-digit minor) to match the Git tags and Docker image tags.
 
 ## [Unreleased]
 
+## [1.02] - 2026-12-26
+
+### Changed
+- Slim scrollbars, in the app's own colours, in both the light and dark looks, to match the other
+  Home web apps.
+
 ## [1.01] - 2026-12-26
 
 ### Changed
